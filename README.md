@@ -1,6 +1,6 @@
 # SQL Data Analysis — E-Commerce Orders
 
-**Project 3 of personal finance research internship**
+**Project 3**
 Goal: Use SQL to extract business insights from a real order-level dataset.
 
 ## Overview
@@ -95,6 +95,3 @@ e.g. SQLite's `strftime()` vs MySQL's `DATE_FORMAT()`).
 - Grouping and summarizing data with `GROUP BY` and `HAVING`
 - Aggregate functions: `COUNT`, `SUM`, `AVG`
 - Building a relational database (SQLite) from a raw spreadsheet using Python (pandas + sqlite3)
-
----
-*Part of a personal finance research internship project series.*
